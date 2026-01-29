@@ -1,0 +1,41 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "ovomsart-db",
+          "appId": "1:1048837894105:android:767eb18d983715d1cef3c8",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "ovomsart-db",
+          "configurations": {
+            "android": "1:1048837894105:android:767eb18d983715d1cef3c8",
+            "ios": "1:1048837894105:ios:3b02473664b7f85fcef3c8",
+            "macos": "1:1048837894105:ios:3b02473664b7f85fcef3c8",
+            "web": "1:1048837894105:web:338c0ba292f3e039cef3c8",
+            "windows": "1:1048837894105:web:0d22b2a00450f34bcef3c8"
+          }
+        }
+      }
+    }
+  },
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "default",
+      "ignore": [
+        "node_modules",
+        ".git",
+        "firebase-debug.log",
+        "firebase-debug.*.log",
+        "*.local"
+      ],
+      "predeploy": [
+        "npm --prefix \"$RESOURCE_DIR\" run lint"
+      ]
+    }
+  ]
+}

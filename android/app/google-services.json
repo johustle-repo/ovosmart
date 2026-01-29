@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "1048837894105",
+    "firebase_url": "https://ovomsart-db-default-rtdb.firebaseio.com",
+    "project_id": "ovomsart-db",
+    "storage_bucket": "ovomsart-db.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1048837894105:android:d618169d64f38202cef3c8",
+        "android_client_info": {
+          "package_name": "com.example.ovosmart_apk"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyABbfGPYc5XcXcT0YCI_wZpwZP5nUe_cKU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1048837894105:android:b6c66d4170f9320dcef3c8",
+        "android_client_info": {
+          "package_name": "com.example.ovosmart_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyABbfGPYc5XcXcT0YCI_wZpwZP5nUe_cKU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1048837894105:android:767eb18d983715d1cef3c8",
+        "android_client_info": {
+          "package_name": "com.example.updated_ovosmart"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyABbfGPYc5XcXcT0YCI_wZpwZP5nUe_cKU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
